@@ -1,6 +1,6 @@
 import pytest
-from calculator_green import addieren, subtrahieren
-#from calculator_blue import addieren, subtrahieren
+#from calculator_green import addieren, subtrahieren
+from calculator_blue import addieren, subtrahieren
 #from calculator_red import addieren, subtrahieren
 
 def test_addieren():
